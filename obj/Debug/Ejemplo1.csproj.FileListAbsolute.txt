@@ -1,0 +1,27 @@
+C:\Users\ffcas\OneDrive\Escritorio\Metodo Funcional\Ejemplo1\bin\Debug\Ejemplo1.exe.config
+C:\Users\ffcas\OneDrive\Escritorio\Metodo Funcional\Ejemplo1\bin\Debug\Ejemplo1.exe
+C:\Users\ffcas\OneDrive\Escritorio\Metodo Funcional\Ejemplo1\bin\Debug\Ejemplo1.pdb
+C:\Users\ffcas\OneDrive\Escritorio\Metodo Funcional\Ejemplo1\obj\Debug\Ejemplo1.csproj.AssemblyReference.cache
+C:\Users\ffcas\OneDrive\Escritorio\Metodo Funcional\Ejemplo1\obj\Debug\Ejemplo1.csproj.SuggestedBindingRedirects.cache
+C:\Users\ffcas\OneDrive\Escritorio\Metodo Funcional\Ejemplo1\obj\Debug\Ejemplo1.Form1.resources
+C:\Users\ffcas\OneDrive\Escritorio\Metodo Funcional\Ejemplo1\obj\Debug\Ejemplo1.InicioDeSesioncs.resources
+C:\Users\ffcas\OneDrive\Escritorio\Metodo Funcional\Ejemplo1\obj\Debug\Ejemplo1.Properties.Resources.resources
+C:\Users\ffcas\OneDrive\Escritorio\Metodo Funcional\Ejemplo1\obj\Debug\Ejemplo1.RegistroUsuario.resources
+C:\Users\ffcas\OneDrive\Escritorio\Metodo Funcional\Ejemplo1\obj\Debug\Ejemplo1.csproj.GenerateResource.cache
+C:\Users\ffcas\OneDrive\Escritorio\Metodo Funcional\Ejemplo1\obj\Debug\Ejemplo1.csproj.CoreCompileInputs.cache
+C:\Users\ffcas\OneDrive\Escritorio\Metodo Funcional\Ejemplo1\obj\Debug\Ejemplo1.exe
+C:\Users\ffcas\OneDrive\Escritorio\Metodo Funcional\Ejemplo1\obj\Debug\Ejemplo1.pdb
+C:\Users\mario\Downloads\Ejemplo1\bin\Debug\Ejemplo1.exe.config
+C:\Users\mario\Downloads\Ejemplo1\bin\Debug\Ejemplo1.exe
+C:\Users\mario\Downloads\Ejemplo1\bin\Debug\Ejemplo1.pdb
+C:\Users\mario\Downloads\Ejemplo1\obj\Debug\Ejemplo1.csproj.AssemblyReference.cache
+C:\Users\mario\Downloads\Ejemplo1\obj\Debug\Ejemplo1.csproj.SuggestedBindingRedirects.cache
+C:\Users\mario\Downloads\Ejemplo1\obj\Debug\Ejemplo1.InicioDeSesioncs.resources
+C:\Users\mario\Downloads\Ejemplo1\obj\Debug\Ejemplo1.Properties.Resources.resources
+C:\Users\mario\Downloads\Ejemplo1\obj\Debug\Ejemplo1.RegistroUsuario.resources
+C:\Users\mario\Downloads\Ejemplo1\obj\Debug\Ejemplo1.csproj.GenerateResource.cache
+C:\Users\mario\Downloads\Ejemplo1\obj\Debug\Ejemplo1.csproj.CoreCompileInputs.cache
+C:\Users\mario\Downloads\Ejemplo1\obj\Debug\Ejemplo1.exe
+C:\Users\mario\Downloads\Ejemplo1\obj\Debug\Ejemplo1.pdb
+C:\Users\mario\Downloads\Ejemplo1\obj\Debug\Ejemplo1.frmInicioApp.resources
+C:\Users\mario\Downloads\Ejemplo1\obj\Debug\Ejemplo1.InicioSesionSuperUsuario.resources
